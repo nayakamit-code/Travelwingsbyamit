@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Travel wings </title>
+</head>
+
+<body>
+  <nav>
+    <div class="nav__header">
+      <div class="nav__logo">
+        <a href="#" class="logo">
+          Travel wings</a>
+      </div>
+      <div class="nav__menu__btn" id="menu-btn">
+        <i class="ri-menu-line"></i>
+      </div>
+    </div>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#tour ">TOUR</a></li>
+      <li><a href="#package">PACKAGE</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+      <a href="#gallery">GALLERY</a>
+    </ul>
+    <div class="nav__btns">
+      <button class="btn">BOOK TRIP</button>
+    </div>
+  </nav>
+
+  <header id="home">
+    <div class="header__container">
+      <div class="header__content">
+        <p>ELEVATE YOUR TRAVEL JOURNEY</p>
+        <h1>Experience The Magic Of Flight!</h1>
+        <div class="header__btns">
+
+          <form action="">
+            <div class="inputBox">
+              <span>where to?</span>
+              <select name="place" id="place" required>
+                <option value="" disabled selected>
+                <option value="" disabled selected>Select Your Favourite tourist Place</option>
+                </option>
+                <!-- Odisha favorite tourist Places -->
+                <optgroup label="Odisha">
+                  <option value="bhubaneswar">Bhubaneswar</option>
+                  <option value="daringbadi">Daringbadi - Kashmir of Odisha</option>
+                  <option value="Phulbani">Phulbani</option>
+                  <option value="cuttack">Cuttack</option>
+                  <option value="Chhadakia">Chhadakia</option>
+                  <option value="Dasingbadi">Dasingbadi</option>
+                  <option value="Bamunigan">Bamunigan</option>
+                  <option value="Baliguda">Baliguda</option>
+                  <option value="Mohana">Mohana</option>
+                  <option value="Berhampur">Berhampur</option>
+                  <option value="Adaba">Adaba</option>
+                  <option value="Kakudiruma">Kakudiruma</option>
+                  <option value="Khairapalli">Khairapalli</option>
+                  <option value="Dakringia">Dakringia</option>
+                  <option value="Lachipeta">Lachipeta</option>
+                  <option value="Kerkebadi">Kerkebadi</option>
+                  <option value="Alarsahi">Alarsahi</option>
+                  <option value="chilika">Chilika Lake</option>
+                  <option value="gopalpur">Gopalpur-on-Sea</option>
+                  <option value="chandipur">Chandipur Beach</option>
+                  <option value="talasari">Talasari Beach</option>
+                  <option value="simlipal">Simlipal National Park</option>
+                  <option value="bhitarkanika">Bhitarkanika National Park</option>
+                  <option value="satkosia">Satkosia Gorge</option <option value="Taptapani">Taptapani</option </option>
+                  <option value="mahendragiri">Mahendragiri Hills</option>
+                  <option value="dhauligiri">Dhauligiri Shanti Stupa</option>
+                  <option value="ratnagiri">Ratnagiri Buddhist Site</option>
+                  <option value="lalitgiri">Lalitgiri Buddhist Site</option>
+                  <option value="udaigiri">Udayagiri Buddhist Site</option>
+                  <option value="koraput">Koraput</option>
+                  <option value="jeypore">Jeypore</option>
+                  <option value="taptapani">Taptapani Hot Springs</option>
+                  <option value="chandragiri">Chandragiri - Mini Tibet</option>
+                  <option value="hirakud_dam">Hirakud Dam, Sambalpur</option>
+                  <option value="raghurajpur">Raghurajpur Heritage Village</option>
+                  <option value="bara_kumar">Bara Kumar & Chhota Kumar Islands</option>
+                </optgroup>
+                <!-- India -->
+                <optgroup label="India">
+                  <option value="goa">Goa</option>
+                  <option value="manali">Manali</option>
+                  <option value="shimla">Shimla</option>
+                  <option value="jaipur">Jaipur</option>
+                  <option value="udaipur">Udaipur</option>
+                  <option value="agra">Agra</option>
+                  <option value="varanasi">Varanasi</option>
+                  <option value="kerala">Kerala - Munnar</option>
+                  <option value="alleppey">Kerala - Alleppey</option>
+                  <option value="ooty">Ooty</option>
+                  <option value="Thailand">Thailand</option>
+                  <option value="Munnar">Munnar</option>
+                  <option value="Kashmir">Kashmir</option>
+                  <option value="kodaikanal">Kodaikanal</option>
+                  <option value="darjeeling">Darjeeling</option>
+                  <option value="gangtok">Gangtok</option>
+                  <option value="ladakh">Ladakh</option>
+                  <option value="kashmir">Kashmir - Srinagar</option>
+                  <option value="amritsar">Amritsar</option>
+                  <option value="rishikesh">Rishikesh</option>
+                  <option value="haridwar">Haridwar</option>
+                  <option value="mumbai">Mumbai</option>
+                  <option value="delhi">Delhi</option>
+                  <option value="kolkata">Kolkata</option>
+                  <option value="chennai">Chennai</option>
+                  <option value="bangalore">Bangalore</option>
+                  <option value="hyderabad">Hyderabad</option>
+                  <option value="pune">Pune</option>
+                  <option value="bhubaneswar">Bhubaneswar</option>
+                  <option value="andaman">Andaman & Nicobar</option>
+                  <option value="lakshadweep">Lakshadweep</option <option vlue="majuli">Majuli Island, Assam</option>
+                  <option value="guwahati">Guwahati, Assam</option>
+                  <option value="manas">Manas National Park, Assam</option>
+                  <option value="sivasagar">Sivasagar, Assam</option>
+                  <option value="haflong">Haflong, Assam</option>
+                  <option value="shillong">Shillong, Meghalaya</option>
+                  <option value="cherrapunji">Cherrapunji, Meghalaya</option>
+                  <option value="dawki">Dawki, Meghalaya</option>
+                  <option value="Kashmir">Kashmir</option>
+                  <option value="living_root_bridge">Living Root Bridges, Meghalaya</option>
+                  <option value="mawlynnong">Mawlynnong, Meghalaya</option>
+                  <option value="mawsynram">Mawsynram, Meghalaya</option>
+                  <option value="kochi">Kochi / Cochin - Fort Kochi</option>
+                  <option value="thekkady">Thekkady - Periyar Wildlife</option>
+                  <option value="kovalam">Kovalam Beach</option>
+                  <option value="varkala">Varkala Beach & Cliff</option>
+                  <option value="wayanad">Wayanad</option>
+                  <option value="kumarakom">Kumarakom Backwaters</option>
+                  <option value="trivandrum">Thiruvananthapuram / Trivandrum</option>
+                  <option value="athirappilly">Athirappilly Waterfalls</option>
+                  <option value="bekal">Bekal Fort & Beach</option>
+                  <option value="vagamon">Vagamon</option>
+                  <option value="ponmudi">Ponmudi Hills</option>
+                  <option value="guruvayur">Guruvayur Temple</option>
+                  <option value="idukki">Idukki Dam & Hills</option>
+                  <option value="marari">Marari Beach</option>
+                  <option value="poovar">Poovar Island</option>
+                  <option value="thenmala">Thenmala Eco Tourism</option>
+                  <option value="silent_valley">Silent Valley National Park</option>
+                  <option value="chennai">Chennai - Marina Beach</option>
+                  <option value="kanyakumari">Kanyakumari</option>
+                  <option value="visakhapatnam">Visakhapatnam / Vizag</option>
+                  <option value="araku_valley">Araku Valley</option>
+                  <option value="tsomgo_lake">Tsomgo Lake / Changu Lake</option>
+                  <option value="nathula_pass">Nathula Pass - Indo-China Border</option>
+                  <option value="pelling">Pelling - Skywalk</option>
+                  <option value="yumthang_valley">Yumthang Valley - Valley of Flowers</option>
+                  <option value="gurudongmar_lake">Gurudongmar Lake</option>
+                  <option value="lachung">Lachung Village</option>
+                  <option value="lachen">Lachen Village</option>
+                  <option value="zero_point">Zero Point / Yumesamdong</option>
+                  <option value="ravangla">Ravangla - Buddha Park</option>
+                  <!-- International -->
+                <optgroup label="International">
+                  <option value="bali">Bali, Indonesia</option>
+                  <option value="maldives">Maldives</option>
+                  <option value="dubai">Dubai, UAE</option>
+                  <option value="singapore">Singapore</option>
+                  <option value="thailand">Bangkok, Thailand</option>
+                  <option value="phuket">Phuket, Thailand</option>
+                  <option value="malaysia">Kuala Lumpur, Malaysia</option>
+                  <option value="sri_lanka">Colombo, Sri Lanka</option>
+                  <option value="nepal">Kathmandu, Nepal</option>
+                  <option value="bhutan">Thimphu, Bhutan</option>
+                  <option value="paris">Paris, France-Eiffel Tower</option>
+                  <option value="london">London, UK-Big Ben</option>
+                  <option value="switzerland">Switzerland</option>
+                  <option value="italy">Rome, Italy</option>
+                  <option value="usa">New York, USA</option>
+                  <option value="new_york">New York, USA - Times Square</option>
+                  <option value="niagara_falls">Niagara Falls - USA/Canada</option>
+                  <option value="las_vegas">Las Vegas, USA</option>
+                  <option value="rio_de_janeiro">Rio de Janeiro, Brazil</option>
+                  <option value="cancun">Cancun, Mexico</option>
+                  <option value="sydney">Sydney, Australia - Opera House</option>
+                  <option value="cairo">Cairo, Egypt - Pyramids</option>
+                  <option value="cape_town">Cape Town, South Africa</option>
+                  <option value="switzerland">Switzerland - Swiss Alps</option>
+                  <option value="santorini">Santorini, Greece</option>
+                  <option value="amsterdam">Amsterdam, Netherlands</option>
+                  <option value="tokyo">Tokyo, Japan</option>
+                  <option value="kuala_lumpur">Kuala Lumpur, Malaysia</option>
+                  <option value="niagara_falls">Niagara Falls, Ontario</option>
+                  <option value="banff_national_park">Banff National Park, Alberta</option>
+                  <option value="cn_tower">CN Tower, Toronto</option>
+                  <option value="vancouver">Vancouver, British Columbia</option>
+                  <option value="quebec_city">Quebec City, Quebec</option>
+                  <option value="jasper_national_park">Jasper National Park, Alberta</option>
+                  <option value="montreal">Montreal, Quebec</option>
+                  <option value="lake_louise">Lake Louise, Alberta</option>
+                  <option value="whistler">Whistler, British Columbia</option>
+                  <option value="ottawa">Ottawa - Parliament Hill</option>
+                  <option value="peggy_cove">Peggy's Cove, Nova Scotia</option>
+                  <option value="yukon">Yukon - Northern Lights</option>
+                  <option value="prince_edward_island">Prince Edward Island</option>
+                  <option value="gros_morne">Gros Morne National Park, NL</option>
+                  <option value="capilano_bridge">Capilano Suspension Bridge, Vancouver</option>
+                  <option value="thousand_islands">Thousand Islands, Ontario</option>
+                  <option value="churchill">Churchill, Manitoba - Polar Bears</option>
+                  <option value="stanley_park">Stanley Park, Vancouver</option>
+                  <option value="old_montreal">Old Montreal</option>
+                  <option value="tofin">Tofino, Vancouver Island</option>
+                  <option value="kuta_beach">Kuta Beach</option>
+                  <option value="seminyak">Seminyak Beach</option>
+                  <option value="ubud">Ubud - Monkey Forest & Rice Terraces</option>
+                  <option value="tanah_lot">Tanah Lot Temple</option>
+                  <option value="uluwatu_temple">Uluwatu Temple & Kecak Dance</option>
+                  <option value="nusa_penida">Nusa Penida Island</option>
+                  <option value="nusa_lembongan">Nusa Lembongan Island</option>
+                  <option value="mount_batur">Mount Batur - Sunrise Trek</option>
+                  <option value="tegalalang">Tegalalang Rice Terrace</option>
+                  <option value="ulun_danu">Ulun Danu Beratan Temple</option>
+                  <option value="besakih_temple">Besakih Temple - Mother Temple</option>
+                  <option value="canggu">Canggu Beach</option>
+                  <option value="jimbaran_bay">Jimbaran Bay - Seafood Beach</option>
+                  <option value="sanur_beach">Sanur Beach</option>
+                  <option value="tirta_empul">Tirta Empul Holy Water Temple</option>
+                  <option value="gitgit_waterfall">Gitgit Waterfall</option>
+                  <option value="tegenungan_waterfall">Tegenungan Waterfall</option>
+                  <option value="bali_swing">Bali Swing, Ubud</option>
+                  <option value="garuda_wisnu">Garuda Wisnu Kencana Cultural Park</option>
+                  <option value="Any other tourist place">Any other tourist place</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="inputBox">
+              <span>when?</span>
+              <input type="date" value="">
+            </div>
+            <div class="inputBox">
+              <span>how many?</span>
+              <input type="number" placeholder="Number of Travelers" value="" min="1">
+
+
+
+              <!-- HTML Code -->
+              <button type="submit" class="booking-btn modern-glow">Book Now</button>
+            </div>
+          </form>
+
+          <button class="btn">Book A Trip Now</button>
+          <a href="#">
+            <span><i class="ri-play-circle-fill"></i></span>
+          </a>
+        </div>
+      </div>
+
+      <div class=" header__image">
+        <img src="assets/header.png" + alt="header" />
+      </div>
+    </div>
+  </header>
+
+  <section class="section__container destination__container" id="about">
+    <h2 class="section__header">Journey To Explore World</h2>
+    <p class="section__description">
+      Discover the Most Loved Destinations Around the Globe
+    </p>
+    <div class="destination__grid">
+      <div class="destination__card">
+        <img src="assets/destination-1.jpg" alt="destination" />
+        <div class="destination__card__details">
+          <div>
+            <h4>Island in the Gulfof Thialand</h4>
+            <p> Thialand, Kingdom of Thialand</p>
+          </div>
+          @amit
+          <div class="destination__rating">
+            <span><i class="ri-star-fill"></i></span>
+            4.8
+          </div>
+        </div>
+      </div>
+      <div class="destination__card">
+        <img src="assets/destination-2.jpg" alt="destination" />
+        <div class="destination__card__details">
+          <div>
+            <h4>Koh Tao, The Island</h4>
+            <p>Thialand</p>
+          </div>
+          @hener
+          <div class="destination__rating">
+            <span><i class="ri-star-fill"></i></span>
+            4.6
+          </div>
+        </div>
+      </div>
+
+      <div class="destination__card">
+        <img src="assets/destination-3.jpg" alt="destination" />
+        <div class="destination__card__details">
+          <div>
+            <h4>Island of the Gods</h4>
+            <p>Bali, Indonesia</p>
+          </div>
+          @Asita
+          <div class="destination__rating">
+            <span><i class="ri-star-fill"></i></span>
+            4.9
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="destination__card">
+    <img src="assets/destination-4.jpg" alt="destination" />
+    <div class="destination__card__details">
+      <div>
+        <h5>Island of the Gods</h5>
+        <p2>silver polynesia</p2>
+      </div>
+      @Amit
+
+      <div class="destination__rating">
+        <span><i class="ri-star-fill"></i></span>
+        4.8
+      </div>
+    </div>
+  </div>
+  </div>
+
+  </section>
+  <section class="section__container journey__container" id="tour">
+    <h2 class="section__header">Journey To The Sky Made Simple!</h2>
+    <p class="section__description">
+      Effortless Planning for Your Next Adventure
+    </p>
+    <div class="journey__grid">
+      <div class="journey__card">
+        <div class="journey__card__bg">
+          <span><i class="ri-bookmark-3-line"></i></span>
+          <h4>Easy Booking Process</h4>
+        </div>
+        <div class="journey__card__content">
+          <span><i class="ri-bookmark-3-line"></i></span>
+          <h4>Easy Reservations, One Click Away</h4>
+          <p>
+            From caring flights and warm rooms to joyful days out and rides that keep you safe, all you need is
+            gathered
+            here. Travel planning feels soft, simple, and kind.making travel
+            planning effortless.
+          </p>
+        </div>
+      </div>
+      <div class="journey__card">
+        <div class="journey__card__bg">
+          <span><i class="ri-landscape-fill"></i></span>
+          <h4>Your Own Travel plan</h4>
+        </div>
+        <div class="journey__card__content">
+          <span><i class="ri-landscape-fill"></i></span>
+          <h4>Travel planned Just for You</h4>
+          <p>
+            Adventure, culture, rest, or joy — tell us what lights you up. We’ll weave it into gentle days that match
+            your rhythm. Because a good trip doesn’t just take you places. It feels like you. It's increased paragraph
+          </p>
+        </div>
+      </div>
+
+      <div class="journey__card">
+        <div class="journey__card__bg">
+          <span><i class="ri-map-2-line"></i></span>
+          <h4>Places that Hold our Heart</h4>
+        </div>
+        <div class="journey__card__content">
+          <span><i class="ri-map-2-line"></i></span>
+          <h4>Cherished Insider Tips and Recommendations</h4>
+          <p>We provide lovingly curated
+            recommendations for cozy dining, soulful
+            sightseeing, and little hidden gems, so you
+            can experience each destination with ease,
+            like a dear friend showing you around.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section__container showcase__container" id="package">
+    <div class="showcase__image">
+      <img src="assets/showcase.jpg" alt="showcase" />
+    </div>
+    <div class="showcase__content">
+      <h4>Unleash wanderlust with Travel wings</h4>
+      <p>
+        Step into a journey spun just for you with travel Wings, where wanderers’ daydreams take flight. Our heartbeat
+        is to kindle your adventures and hold your hand along the way — whether you’re drawn to city streets that
+        shimmer with neon and laughter, shores where the sea hums lullabies, or ancient stones that keep centuries of
+        secrets. tiny delights that guidebooks miss — so you can roam with
+        gentle courage and wide-eyed wonder. From the first spark of “let’s go” to the last grain of sand in your
+        suitcase, we tend to your journey like a garden, making every step bloom.
+        <BR> <BR>
+        And when the road calls you back, Travel Wings is already waiting — with new letters to unfold, fresh scents
+        on
+        the breeze, and places that remember your name. Because travel isn’t just where you go, it’s how you’re
+        changed
+        when you return: braver, softer, fuller, with pockets lined in seashells and stories. We don’t just send you
+        off. We welcome you home to yourself, one passport stamp, one shared smile, one quiet sunrise at a time.
+
+        <br> <br>
+        Maybe it starts with a photo: fishing boats painted the color of marigolds. Maybe it’s a story your
+        grandmother
+        once told about a city where the sea meets the sky. Whatever the spark, amitGo Wings catches it and fans it
+        gently. We listen for the kind of traveler you are when no one’s watching — the one who stops to watch
+        children
+        fly kites, who keeps boarding passes like pressed flowers, who believes the best souvenirs are the ones you
+        can’t buy.
+
+        <br> <br>
+
+        Step into a journey spun just for you with amitGo Wings, where wanderers’ daydreams take flight. Our heartbeat
+        is to kindle your adventures and hold your hand along the way — whether you’re drawn to city streets that
+        shimmer with neon and laughter, shores where the sea hums lullabies, or ancient stones that keep centuries of
+        secrets. At amitGo Wings, we gather destinations like love letters and weave itineraries as soft as your
+        favorite scarf, so every mile feels stitched to your soul.
+    </div>
+    </p>
+
+    <div class="destination__card">
+      <img src="assets/destination-6.jpeg" alt="destination" />
+      <div class="destination__card__details">
+        <h4>Nature heals & restores</h4>
+        <P>
+          a perfect blend of barefoot adventure and quiet wonder by the ocean.
+        </P>
+      </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </p>
+
+    <!-- Your Button + Play Icon -->
+    <div class="booking-section">
+      <button class="btn" onclick="showBookingForm()">Book A Trip Now</button>
+      <a href="javascript:void(0)" onclick="showPromoVideo()">
+        <span><i class="ri-play-circle-fill"></i></span>
+      </a>
+    </div>
+
+    <!-- Trip Booking Registration Form -->
+    <div id="bookingPopup" class="popup-overlay">
+      <div class="popup-form">
+        <div class="form-header">
+          <h3>Register For Your Trip</h3>
+          <button class="close-popup" onclick="hideBookingForm()">&times;</button>
+        </div>
+
+        <form action="/trip-register" method="POST" id="tripRegisterForm">
+          <div class="form-field">
+            <label>Name *</label>
+            <input type="text" name="name" required placeholder="Your Full Name">
+          </div>
+
+          <div class="field-group">
+            <div class="form-field">
+              <label>Email *</label>
+              <input type="email" name="email" required placeholder="you@mail.com">
+            </div>
+            <div class="form-field">
+              <label>Phone *</label>
+              <input type="tel" name="phone" required placeholder="+91 8249326784">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label>Destination *</label>
+            <select name="destination" required>
+              <option value="">-- Select Place --</option>
+              <!-- Odisha favorite tourist Places -->
+              <optgroup label="Odisha">
+                <option value="bhubaneswar">Bhubaneswar</option>
+                <option value="daringbadi">Daringbadi - Kashmir of Odisha</option>
+                <option value="Phulbani">Phulbani</option>
+                <option value="cuttack">Cuttack</option>
+                <option value="Chhadakia">Chhadakia</option>
+                <option value="Dasingbadi">Dasingbadi</option>
+                <option value="Bamunigan">Bamunigan</option>
+                <option value="Baliguda">Baliguda</option>
+                <option value="Mohana">Mohana</option>
+                <option value="Berhampur">Berhampur</option>
+                <option value="Adaba">Adaba</option>
+                <option value="Kakudiruma">Kakudiruma</option>
+                <option value="Khairapalli">Khairapalli</option>
+                <option value="Dakringia">Dakringia</option>
+                <option value="Lachipeta">Lachipeta</option>
+                <option value="Kerkebadi">Kerkebadi</option>
+                <option value="Alarsahi">Alarsahi</option>
+                <option value="chilika">Chilika Lake</option>
+                <option value="gopalpur">Gopalpur-on-Sea</option>
+                <option value="chandipur">Chandipur Beach</option>
+                <option value="talasari">Talasari Beach</option>
+                <option value="simlipal">Simlipal National Park</option>
+                <option value="bhitarkanika">Bhitarkanika National Park</option>
+                <option value="satkosia">Satkosia Gorge</option <option value="Taptapani">Taptapani</option </option>
+                <option value="mahendragiri">Mahendragiri Hills</option>
+                <option value="dhauligiri">Dhauligiri Shanti Stupa</option>
+                <option value="ratnagiri">Ratnagiri Buddhist Site</option>
+                <option value="lalitgiri">Lalitgiri Buddhist Site</option>
+                <option value="udaigiri">Udayagiri Buddhist Site</option>
+                <option value="koraput">Koraput</option>
+                <option value="jeypore">Jeypore</option>
+                <option value="taptapani">Taptapani Hot Springs</option>
+                <option value="chandragiri">Chandragiri - Mini Tibet</option>
+                <option value="hirakud_dam">Hirakud Dam, Sambalpur</option>
+                <option value="raghurajpur">Raghurajpur Heritage Village</option>
+                <option value="bara_kumar">Bara Kumar & Chhota Kumar Islands</option>
+              </optgroup>
+              <!-- India -->
+              <optgroup label="India">
+                <option value="goa">Goa</option>
+                <option value="manali">Manali</option>
+                <option value="shimla">Shimla</option>
+                <option value="jaipur">Jaipur</option>
+                <option value="udaipur">Udaipur</option>
+                <option value="agra">Agra</option>
+                <option value="varanasi">Varanasi</option>
+                <option value="kerala">Kerala - Munnar</option>
+                <option value="alleppey">Kerala - Alleppey</option>
+                <option value="ooty">Ooty</option>
+                <option value="Thailand">Thailand</option>
+                <option value="Munnar">Munnar</option>
+                <option value="Kashmir">Kashmir</option>
+                <option value="kodaikanal">Kodaikanal</option>
+                <option value="darjeeling">Darjeeling</option>
+                <option value="gangtok">Gangtok</option>
+                <option value="ladakh">Ladakh</option>
+                <option value="kashmir">Kashmir - Srinagar</option>
+                <option value="amritsar">Amritsar</option>
+                <option value="rishikesh">Rishikesh</option>
+                <option value="haridwar">Haridwar</option>
+                <option value="mumbai">Mumbai</option>
+                <option value="delhi">Delhi</option>
+                <option value="kolkata">Kolkata</option>
+                <option value="chennai">Chennai</option>
+                <option value="bangalore">Bangalore</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="pune">Pune</option>
+                <option value="bhubaneswar">Bhubaneswar</option>
+                <option value="andaman">Andaman & Nicobar</option>
+                <option value="lakshadweep">Lakshadweep</option <option vlue="majuli">Majuli Island, Assam</option>
+                <option value="guwahati">Guwahati, Assam</option>
+                <option value="manas">Manas National Park, Assam</option>
+                <option value="sivasagar">Sivasagar, Assam</option>
+                <option value="haflong">Haflong, Assam</option>
+                <option value="shillong">Shillong, Meghalaya</option>
+                <option value="cherrapunji">Cherrapunji, Meghalaya</option>
+                <option value="dawki">Dawki, Meghalaya</option>
+                <option value="Kashmir">Kashmir</option>
+                <option value="living_root_bridge">Living Root Bridges, Meghalaya</option>
+                <option value="mawlynnong">Mawlynnong, Meghalaya</option>
+                <option value="mawsynram">Mawsynram, Meghalaya</option>
+                <option value="kochi">Kochi / Cochin - Fort Kochi</option>
+                <option value="thekkady">Thekkady - Periyar Wildlife</option>
+                <option value="kovalam">Kovalam Beach</option>
+                <option value="varkala">Varkala Beach & Cliff</option>
+                <option value="wayanad">Wayanad</option>
+                <option value="kumarakom">Kumarakom Backwaters</option>
+                <option value="trivandrum">Thiruvananthapuram / Trivandrum</option>
+                <option value="athirappilly">Athirappilly Waterfalls</option>
+                <option value="bekal">Bekal Fort & Beach</option>
+                <option value="vagamon">Vagamon</option>
+                <option value="ponmudi">Ponmudi Hills</option>
+                <option value="guruvayur">Guruvayur Temple</option>
+                <option value="idukki">Idukki Dam & Hills</option>
+                <option value="marari">Marari Beach</option>
+                <option value="poovar">Poovar Island</option>
+                <option value="thenmala">Thenmala Eco Tourism</option>
+                <option value="silent_valley">Silent Valley National Park</option>
+                <option value="chennai">Chennai - Marina Beach</option>
+                <option value="kanyakumari">Kanyakumari</option>
+                <option value="visakhapatnam">Visakhapatnam / Vizag</option>
+                <option value="araku_valley">Araku Valley</option>
+                <option value="tsomgo_lake">Tsomgo Lake / Changu Lake</option>
+                <option value="nathula_pass">Nathula Pass - Indo-China Border</option>
+                <option value="pelling">Pelling - Skywalk</option>
+                <option value="yumthang_valley">Yumthang Valley - Valley of Flowers</option>
+                <option value="gurudongmar_lake">Gurudongmar Lake</option>
+                <option value="lachung">Lachung Village</option>
+                <option value="lachen">Lachen Village</option>
+                <option value="zero_point">Zero Point / Yumesamdong</option>
+                <option value="ravangla">Ravangla - Buddha Park</option>
+                <!-- International-->
+              <optgroup label="International">
+                <option value="bali">Bali, Indonesia</option>
+                <option value="maldives">m</option>
+                <option value="dubai">Dubai, UAE</option>
+                <option value="singapore">Singapore</option>
+                <option value="thailand">Bangkok, Thailand</option>
+                <option value="phuket">Phuket, Thailand</option>
+                <option value="malaysia">Kuala Lumpur, Malaysia</option>
+                <option value="sri_lanka">Colombo, Sri Lanka</option>
+                <option value="nepal">Kathmandu, Nepal</option>
+                <option value="bhutan">Thimphu, Bhutan</option>
+                <option value="paris">Paris, France-Eiffel Tower</option>
+                <option value="london">London, UK-Big Ben</option>
+                <option value="switzerland">Switzerland</option>
+                <option value="italy">Rome, Italy</option>
+                <option value="usa">New York, USA</option>
+                <option value="new_york">New York, USA - Times Square</option>
+                <option value="niagara_falls">Niagara Falls - USA/Canada</option>
+                <option value="las_vegas">Las Vegas, USA</option>
+                <option value="rio_de_janeiro">Rio de Janeiro, Brazil</option>
+                <option value="cancun">Cancun, Mexico</option>
+                <option value="sydney">Sydney, Australia - Opera House</option>
+                <option value="cairo">Cairo, Egypt - Pyramids</option>
+                <option value="cape_town">Cape Town, South Africa</option>
+                <option value="switzerland">Switzerland - Swiss Alps</option>
+                <option value="santorini">Santorini, Greece</option>
+                <option value="amsterdam">Amsterdam, Netherlands</option>
+                <option value="tokyo">Tokyo, Japan</option>
+                <option value="kuala_lumpur">Kuala Lumpur, Malaysia</option>
+                <option value="niagara_falls">Niagara Falls, Ontario</option>
+                <option value="banff_national_park">Banff National Park, Alberta</option>
+                <option value="cn_tower">CN Tower, Toronto</option>
+                <option value="vancouver">Vancouver, British Columbia</option>
+                <option value="quebec_city">Quebec City, Quebec</option>
+                <option value="jasper_national_park">Jasper National Park, Alberta</option>
+                <option value="montreal">Montreal, Quebec</option>
+                <option value="lake_louise">Lake Louise, Alberta</option>
+                <option value="whistler">Whistler, British Columbia</option>
+                <option value="ottawa">Ottawa - Parliament Hill</option>
+                <option value="peggy_cove">Peggy's Cove, Nova Scotia</option>
+                <option value="yukon">Yukon - Northern Lights</option>
+                <option value="prince_edward_island">Prince Edward Island</option>
+                <option value="gros_morne">Gros Morne National Park, NL</option>
+                <option value="capilano_bridge">Capilano Suspension Bridge, Vancouver</option>
+                <option value="thousand_islands">Thousand Islands, Ontario</option>
+                <option value="churchill">Churchill, Manitoba - Polar Bears</option>
+                <option value="stanley_park">Stanley Park, Vancouver</option>
+                <option value="old_montreal">Old Montreal</option>
+                <option value="tofin">Tofino, Vancouver Island</option>
+                <option value="kuta_beach">Kuta Beach</option>
+                <option value="seminyak">Seminyak Beach</option>
+                <option value="ubud">Ubud - Monkey Forest & Rice Terraces</option>
+                <option value="tanah_lot">Tanah Lot Temple</option>
+                <option value="uluwatu_temple">Uluwatu Temple & Kecak Dance</option>
+                <option value="nusa_penida">Nusa Penida Island</option>
+                <option value="nusa_lembongan">Nusa Lembongan Island</option>
+                <option value="mount_batur">Mount Batur - Sunrise Trek</option>
+                <option value="tegalalang">Tegalalang Rice Terrace</option>
+                <option value="ulun_danu">Ulun Danu Beratan Temple</option>
+                <option value="besakih_temple">Besakih Temple - Mother Temple</option>
+                <option value="canggu">Canggu Beach</option>
+                <option value="jimbaran_bay">Jimbaran Bay - Seafood Beach</option>
+                <option value="sanur_beach">Sanur Beach</option>
+                <option value="tirta_empul">Tirta Empul Holy Water Temple</option>
+                <option value="gitgit_waterfall">Gitgit Waterfall</option>
+                <option value="tegenungan_waterfall">Tegenungan Waterfall</option>
+                <option value="bali_swing">Bali Swing, Ubud</option>
+                <option value="garuda_wisnu">Garuda Wisnu Kencana Cultural Park</option>
+                <option value="Any other tourist place">Any other tourist place</option>
+              </optgroup>
+              <optgroup label="Canada">
+                <option value="niagara_falls">Niagara Falls</option>
+                <option value="banff">Banff National Park</option>
+                <option value="vancouver">Vancouver</option>
+                <option value="toronto">Toronto</option>
+              </optgroup>
+              <optgroup label="Thailand">
+                <option value="bangkok">Bangkok</option>
+                <option value="phuket">Phuket</option>
+                <option value="pattaya">Pattaya</option>
+                <option value="krabi">Krabi</option>
+              </optgroup>
+              <optgroup label="Bali">
+                <option value="kuta">Kuta Beach</option>
+                <option value="ubud">Ubud</option>
+                <option value="nusa_penida">Nusa Penida</option>
+                <option value="seminyak">Seminyak</option>
+              </optgroup>
+              <optgroup label="Other Popular">
+                <option value="dubai">Dubai</option>
+                <option value="singapore">Singapore</option>
+                <option value="maldives">Maldives</option>
+                <option value="switzerland">Switzerland</option>
+                <option value="paris">Paris</option>
+                <option value="Any other place">Any other place</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <div class="form-field">
+              <label>Start Date *</label>
+              <input type="date" name="start_date" required>
+            </div>
+            <div class="form-field">
+              <label>Total Travelers *</label>
+              <input type="number" name="total_person" min="1" value="2" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label>Trip Type</label>
+            <select name="trip_type">
+              <option value="family">Family Trip</option>
+              <option value="honeymoon">Honeymoon</option>
+              <option value="friends">Friends Group</option>
+              <option value="solo">Solo Travel</option>
+              <option value="corporate">Corporate Tour</option>
+              <option value="pilgrimage">Pilgrimage Tour</option>
+              <option value="senior_citizen">Senior Citizen Tour</option>
+              <option value="school_trip">School/College Trip</option>
+              <option value="cruise">Cruise Package</option>
+              <option value="wildlife">Wildlife Safari</option>
+              <option value="couple">couple Trip</option>
+              <option value="pilgrimage">Pilgrimage / Religious Tour</option>
+              <option value="beach">Beach Holiday</option>
+              <option value="hill_station">Hill Station Tour</option>
+              <option value="heritage">Heritage & Cultural Tour</option>
+              <option value="adventure">Adventure Trip</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn form-submit-btn">Submit Registration</button>
+          <p class="form-footer">We will call you in 2 hours to confirm (@amit)</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="destination__card">
+      <img src="assets/destination-8.jpeg" alt="destination" />
+      <div class="destination__card__details">
+        <h4>Exlortion & nature beauty</h4>
+        <P>
+          Exploration lives in ocean breeze, Nature beauty paints Golden skies
+        </P>
+      </div>
+    </div>
+    </div>
+    </div>
+
+    <div class="showcase__btn">
+      <button class="btn">
+        Book A Flight Now
+        <span><i class="ri-arrow-right-line"></i></span>
+      </button>
+    </div>
+    </div>
+
+  </section>
+
+  <section id="gallery">
+    <h2 class="section-title">Our Gallery</h2>
+
+    <div class="gallery-wrapper">
+      <button class="scroll-btn left" onclick="scrollGallery(-1)">&#10094;</button>
+      <div class="gallery-row" id="galleryRow">
+        <img src="assets/gallery-1.jpg" alt="Gallery 1">
+        <img src=" assets/gallery-2.jpg" alt="Gallery 2">
+        <img src="assets/gallery-3.jpg" alt="Gallery 3">
+        <img src="assets/Nielit Parivar.jpeg" alt="Gallery 4">
+        <img src="assets/gallery-5.jpg" alt="Nielit Parivar">
+        <img src="assets/gall-1.jpeg" alt="Gall 1">
+        <img src=" assets/gallery-7.jpg" alt="Gallery 7">
+        <img src="assets/gallery-8.jpg" alt="Gallery 8">
+        <img src="assets/gallery-9.jpg" alt="Gallery 9">
+        <img src="assets/gallery-10.jpg" alt="Gallery 10">
+        <img src="assets/gallery-11.jpg" alt="Gallery 11">
+        <img src=" assets/gallery-12.jpg" alt="Gallery 12">
+        <img src="assets/gallery-13.jpg" alt="Gallery 13">
+        <img src="assets/gallery-14.jpg" alt="Gallery 14">
+        <img src="assets/gallery-15.jpg" alt="Gallery 5">
+        <img src="assets/gallery-16.jpg" alt="Gallery 16">
+        <img src=" assets/gallery-17.jpg" alt="Gallery 17">
+        <img src="assets/gallery-18.jpg" alt="Gallery 18">
+        <img src="assets/gallery-19.jpg" alt="Gallery 19">
+        <img src="assets/gallery-20.jpg" alt="Gallery 20">
+        <img src="assets/gallery-21.jpg" alt="Gallery 21">
+        <img src=" assets/gallery-22.jpg" alt="Gallery 22">
+        <img src="assets/gallery-23.jpg" alt="Gallery 23">
+        <img src=" assets/gallery-24.jpg" alt="Gallery 24">
+        <img src="assets/gallery-25.jfif" alt="Gallery 25">
+        <img src="assets/gallery-26.jfif" alt="Gallery 26">
+        <img src="assets/gallery-27.jfif" alt=" gallery 27">
+        <img src="assets/gallery-28.jfif" alt="Gallery 28">
+        <img src=" assets/gallery-29.jfif" alt="Gallery 29">
+        <img src="assets/gallery-30.jfif" alt="Gallery 30">
+        <img src="assets/gallery-31.jfif" alt="Gallery 31">
+        <img src="assets/gallery-32.jfif" alt="Gallery 32">
+        <img src="assets/gallery-33.jfif" alt="Gallery 11">
+        <img src=" assets/gallery-34.jfif" alt="Gallery 34">
+        <img src="assets/gallery-35.jfif" alt="Gallery 35">
+        <img src="assets/gallery-36.jfif" alt="Gallery 36">
+        <img src="assets/gallery-37.jfif" alt="Gallery 37">
+        <img src="assets/gallery-39.jfif" alt="Gallery 39">
+        <img src=" assets/gallery-40.jfif" alt="Gallery 40">
+        <img src="assets/gallery-41.jfif" alt="Gallery 41">
+        <img src="assets/gallery-42.jfif" alt="Gallery 42">
+        <img src="assets/gallery-11.jpg" alt="Gallery 11">
+        <img src=" assets/Daringbadi Hill view.jpg" alt="Daringbadi Hill view">
+        <img src="assets/Daringbadi-Offbeat-Orissa.jpg" alt="Daringbadi-Offbeat-Orissa">
+        <button class="scroll-btn right" onclick="scrollGallery(1)">&#10095;</button>
+      </div>
+  </section>
+
+  <section class="section__container banner__container">
+    <div class="banner__card">
+      <h4>12</h4>
+      <p>Years Experience</p>
+    </div>
+    <div class="banner__card">
+      <h4>15K</h4>
+      <p>Happy Clients</p>
+    </div>
+    <div class="banner__card">
+      <h4>4.8</h4>
+      <p>Overall Ratings</p>
+    </div>
+  </section>
+
+  <section class="section__container discover__container">
+    <h2 class="section__header">Discover The World From Above</h2>
+    <p class="section__description">
+      Experience Breathtaking Views and Unique Perspectives
+    </p>
+    <div class="discover__grid">
+      <div class="discover__card">
+        <span><i class="ri-camera-lens-line"></i></span>
+        <h4>Landmarks In Peace</h4>
+        <p>
+          Discover history the easy way. Beautiful, timeless places — seen comfortably from the sky.
+        </p>
+      </div>
+
+      <div class="discover__card">
+        <span><i class="ri-ship-line"></i></span>
+        <h4>Heritage Sites*</h4>
+        <p>
+          See old and beautiful places from the sky. Feel the history, safely and comfortably with amitGo Wings.
+        </p>
+      </div>
+
+      <div class="discover__card">
+        <span><i class="ri-landscape-line"></i></span>
+        <h4>Cities At Ease</h4>
+        <p>
+          Watch the world slow down from above. Tall towers and busy streets feel calm from your window seat.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section__container client__container">
+    <h2 class="section__header">Trusted By Thousand Travelers</h2>
+    <p class="section__description">
+      See the world through their window seats"Every flight memory clients cherish"
+      <!-- Slider main container -->
+    <div class="swiper">
+      <!-- Additional required wrapper -->
+      <div class="swiper-wrapper">
+        <!-- Slides -->
+        <div class="swiper-slide">
+          <div class="client__card">
+            <div class="client__content">
+              <div class="client__rating">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                Travel Wings transformed my travel experience from start to finish. They found hidden city gems I’d
+                never have discovered and arranged peaceful retreats perfectly. Every detail was thoughtful and
+                seamless. I can't recommend Travel Wings enough for elevated travel.
+              </p>
+            </div>
+
+            <div class="client__details">
+              <img src="assets/CLINT-1.jpg" alt="CLINT" />
+              <div>
+                <h4>Amit Nayak</h4>
+                <h5>Travel Blogger</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="client__card">
+            <div class="client__content">
+              <div class="client__rating">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                My recent journey with Travel Wings was flawless from start to finish. Their curated plans led me to
+                hidden city gems and serene retreats I’d never have found alone. Every detail was perfect. I’m
+                already
+                planning my next trip with them!
+              </p>
+            </div>
+
+            <div class="client__details">
+              <img src="assets/client-2.jpg" alt="client" />
+              <div>
+                <h4>lovely silly</h4>
+                <h5>Adventure Enthusiast</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="client__card">
+            <div class="client__content">
+              <div class="client__rating">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                Travel Wings made my trip effortless. Their plans uncovered hidden city gems and perfect retreats
+                I’d
+                never find alone. Flawless details, zero stress. I’m booking again.
+              </p>
+            </div>
+
+            <div class="client__details">
+              <img src="assets/client-3.jpg" alt="client" />
+              <div>
+                <h4>Hezel le</h4>
+                <h5>Cultural Historian</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="client__card">
+            <div class="client__content">
+              <div class="client__rating">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                Travel Wings made my trip effortless. Their plans uncovered hidden city gems and perfect retreats
+                I’d
+                never find alone. Flawless details, zero stress. I’m booking again.
+              </p>
+            </div>
+
+            <div class="client__details">
+              <img src="assets/client-4.jpg" alt="client" />
+              <div>
+                <h4>David Patel</h4>
+                <h5>Business Executive</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="section__container footer__container">
+      <div class="footer__col">
+        <div class="footer__logo">
+          <a href="#" class="logo">Travel wings</a>
+        </div>
+        <p>
+          Explore the World with a calm mind and happy heart. Your journey begins here_ where effortless planning
+          creates timeless memories.Explore far and near, always feeling safe.Every adventure starts here, where
+          smooth
+          planning gives you time for pure joy.
+        </p>
+        <ul class="footer__socials">
+          <li>
+            <a href="#"><i class="ri-facebook-fill"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="ri-instagram-line"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="ri-youtube-line"></i></a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Flights</a></li>
+          <li><a href="#">Hotels</a></li>
+          <li><a href="#">Cruise</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact Us</h4>
+        <ul class="footer__links">
+          <li>
+            <a href="#">
+              <span><i class="ri-phone-fill"></i></span> +91 8249326784
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span><i class="ri-record-mail-line"></i></span> info@amitwings
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span><i class="ri-map-pin-2-fill"></i></span>Bhubaneswar, India
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Subscribe</h4>
+        <form action="/">
+          <input type="text" placeholder="Enter your email" />
+          <button class="btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bar">
+      Copyright ©amit@2026 Web Design. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    function scrollGallery(direction) {
+      const gallery = document.getElementById('galleryRow');
+      const scrollAmount = 315; // 300px image + 15px gap
+      gallery.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+    }
+  </script>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
